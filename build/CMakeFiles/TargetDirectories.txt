@@ -1,4 +1,0 @@
-C:/linups/lab2/build/CMakeFiles/calculator_lib.dir
-C:/linups/lab2/build/CMakeFiles/calculator.dir
-C:/linups/lab2/build/CMakeFiles/edit_cache.dir
-C:/linups/lab2/build/CMakeFiles/rebuild_cache.dir
